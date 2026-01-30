@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# --- Sanal ortam ---
+venv/
+.venv/
+env/
+
+# --- Veri ve model ağırlıkları (repo boyutunu küçük tutmak için) ---
+data/
+runs/
+*.pt
+*.onnx
+*.engine
+
+# --- Çıktı dosyaları (isteğe bağlı; bunları da paylaşmak istersen satırı sil) ---
+prediction_result.jpg
+result_video.mp4
+simulation_output.mp4
+test_video.mp4
+
+# --- IDE / Cursor ---
+.cursor/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints

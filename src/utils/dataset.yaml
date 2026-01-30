@@ -1,0 +1,11 @@
+path: ../data/processed  # Veri setinin ana yolu
+train: train/images
+val: val/images
+test: test/images
+
+# Sınıf Sayısı (Sadece Polip)
+nc: 1
+
+# Sınıf İsimleri
+names:
+  0: polyp
